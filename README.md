@@ -9,7 +9,9 @@ fixture, and disposes of its engine when inspection completes or fails.
 
 ## Run locally
 
-Use Python 3.11 or later in a virtual environment with the declared dependency.
+Use Python 3.11 in Ubuntu or WSL Ubuntu and install the declared dependency in
+a virtual environment. The byte-exact CLI test expects Linux LF line endings.
+Windows Python may translate the final line ending to CRLF when redirected.
 
     python -m pip install -r requirements.txt
     python schema_inventory.py
